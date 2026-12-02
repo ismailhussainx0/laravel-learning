@@ -18,6 +18,12 @@ class StudentController extends Controller
         'student_name' => 'required',
         'student_email' => 'required|email',
         'student_age' => 'required|numeric|min:18'
+      ],[
+        'student_name.required' => 'Please Enter your Name',
+        'student_email.required' => 'Please Enter your Email',
+        'student_email.email' => 'Please Enter a Valid Email Address',
+        'student_age.required' => 'please Enter your Age',
+        'student_age.min' => 'Age Must be 18 or Greater than 18'
       ]);
 
     
