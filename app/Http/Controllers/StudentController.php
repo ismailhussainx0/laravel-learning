@@ -14,17 +14,18 @@ class StudentController extends Controller
     // store Data from register form
     public function store(Request $request){
 
-        $request->validate([
-            'student_name' => 'required',
-            'student_email' => 'email|required',
-            'student_age' => 'required|numeric|min:18'
-        ]);
+      $validatedData = $request->validate([
+        'student_name' => 'required',
+        'student_email' => 'required|email',
+        'student_age' => 'required|numeric|min:18'
+      ]);
 
-        $name = $request->input('student_name');
-        $email = $request->input('student_email');
-        $age = $request->input('student_age');
-
-        return "Hello $name <br> your email is: $email <br> your age: $age";
+    
+    $name = $validatedData['student_name'];
+    $email = $validatedData['student_email'];
+    $age = $validatedData['student_age'];
+    
+    return "Hello $name <br> your email is: $email <br> your age: $age";
 
     }
 
