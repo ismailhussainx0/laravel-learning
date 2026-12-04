@@ -13,23 +13,30 @@
 
         <label>Student Name:</label>
 
-        <input type="text" name="student_name">
+        <input type="text" name="student_name" placeholder="name">
 
         @error('student_name')
             <p>{{ $message }}</p>
         @enderror
         
-        <input type="email" name="student_email">
+        <input type="email" name="student_email" placeholder="email">
 
         @error('student_email')
             <p>{{$message}}</p>
         @enderror
         
-        <input type="number" name="student_age">
+        <input type="number" name="student_age" placeholder="age">
 
         @error('student_age')
             <p>{{$message}}</p>
         @enderror
+
+        <input type="number" name="password" placeholder="password">
+
+        @error('password')
+            <p>{{$message}}</p>
+        @enderror
+
 
         <button type="submit">Register</button>
 
