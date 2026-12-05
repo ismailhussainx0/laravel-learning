@@ -31,7 +31,7 @@
             <p>{{$message}}</p>
         @enderror
 
-        <input type="number" name="password" placeholder="password">
+        <input type="password" name="password" placeholder="password">
 
         @error('password')
             <p>{{$message}}</p>
